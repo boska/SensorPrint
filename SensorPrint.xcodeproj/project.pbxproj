@@ -1,0 +1,275 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		005DE8B0053443E786527682 /* SensorPrintApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01B44614810E4A0CB4973207 /* SensorPrintApp.swift */; };
+		042A7586801C442C95007D9C /* FingerprintView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EF6C3FE542144C0BD40F90F /* FingerprintView.swift */; };
+		480BB02ABCBD4A6E8701A518 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C9BA7518AE44BB5B191DC74 /* ContentView.swift */; };
+		938EB54AF0D54F73956DBD6F /* SensorSampler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C28E340763542F0B9918409 /* SensorSampler.swift */; };
+		F190D98DC05A4D92BE70C0A9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EDA61458D17D483A84FA77DE /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		01B44614810E4A0CB4973207 /* SensorPrintApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorPrintApp.swift; sourceTree = "<group>"; };
+		3EF6C3FE542144C0BD40F90F /* FingerprintView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FingerprintView.swift; sourceTree = "<group>"; };
+		6C28E340763542F0B9918409 /* SensorSampler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorSampler.swift; sourceTree = "<group>"; };
+		7C9BA7518AE44BB5B191DC74 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E7EF2D5F9F39427886F72278 /* SensorPrint.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SensorPrint.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EDA61458D17D483A84FA77DE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		92174CE8026C457BBFF3D775 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		13E6E5AF5BEE49E0B277CDD8 = {
+			isa = PBXGroup;
+			children = (
+				D29EDC39B93545068B7E0C3C /* SensorPrint */,
+				DCCDA7F5D8864D049F9F04FA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D29EDC39B93545068B7E0C3C /* SensorPrint */ = {
+			isa = PBXGroup;
+			children = (
+				01B44614810E4A0CB4973207 /* SensorPrintApp.swift */,
+				7C9BA7518AE44BB5B191DC74 /* ContentView.swift */,
+				6C28E340763542F0B9918409 /* SensorSampler.swift */,
+				3EF6C3FE542144C0BD40F90F /* FingerprintView.swift */,
+				EDA61458D17D483A84FA77DE /* Assets.xcassets */,
+			);
+			path = SensorPrint;
+			sourceTree = "<group>";
+		};
+		DCCDA7F5D8864D049F9F04FA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E7EF2D5F9F39427886F72278 /* SensorPrint.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8906534AA8104536A9BBB3DE /* SensorPrint */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A3D216024D3B4AA5809FEB10 /* Build configuration list for PBXNativeTarget "SensorPrint" */;
+			buildPhases = (
+				53750DD5E3944A8EA1D07649 /* Sources */,
+				92174CE8026C457BBFF3D775 /* Frameworks */,
+				3EBE049EBB014EE78AEBB8FC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SensorPrint;
+			productName = SensorPrint;
+			productReference = E7EF2D5F9F39427886F72278 /* SensorPrint.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B0033EA225964AB3AA642F50 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					8906534AA8104536A9BBB3DE = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 298907F44D6A4ACD89A73E7A /* Build configuration list for PBXProject "SensorPrint" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 13E6E5AF5BEE49E0B277CDD8;
+			productRefGroup = DCCDA7F5D8864D049F9F04FA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8906534AA8104536A9BBB3DE /* SensorPrint */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3EBE049EBB014EE78AEBB8FC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F190D98DC05A4D92BE70C0A9 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		53750DD5E3944A8EA1D07649 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				005DE8B0053443E786527682 /* SensorPrintApp.swift in Sources */,
+				480BB02ABCBD4A6E8701A518 /* ContentView.swift in Sources */,
+				938EB54AF0D54F73956DBD6F /* SensorSampler.swift in Sources */,
+				042A7586801C442C95007D9C /* FingerprintView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2C3AD34C4F0A4E63848083A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9B940375900847319258E028 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BF1AD02D3D7D49F08953EF92 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSTCAT_COMPILER_APPICON_NAME = AppIcon;
+				ASSTCAT_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3V6E7JUYWG;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LE_SWIFT_VERSION = 5.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.boska.sensorprint;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CF9C5593C30145F9A9D7B733 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSTCAT_COMPILER_APPICON_NAME = AppIcon;
+				ASSTCAT_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3V6E7JUYWG;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LE_SWIFT_VERSION = 5.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.boska.sensorprint;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		298907F44D6A4ACD89A73E7A /* Build configuration list for PBXProject "SensorPrint" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2C3AD34C4F0A4E63848083A7 /* Debug */,
+				9B940375900847319258E028 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A3D216024D3B4AA5809FEB10 /* Build configuration list for PBXNativeTarget "SensorPrint" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF1AD02D3D7D49F08953EF92 /* Debug */,
+				CF9C5593C30145F9A9D7B733 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B0033EA225964AB3AA642F50 /* Project object */;
+}
